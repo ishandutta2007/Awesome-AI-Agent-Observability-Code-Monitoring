@@ -136,6 +136,9 @@ All open-source repositories below are sorted in descending order by their GitHu
 23. **[Weights & Biases Weave (`wandb/weave`)](https://github.com/wandb/weave)** [![GitHub_Stars](https://img.shields.io/github/stars/wandb/weave?style=social&color=white)](https://github.com/wandb/weave/stargazers)  
     Lightweight open-source toolkit for tracking function calls, tool executions, and evaluation metrics across LLM applications and autonomous agents.
 
+24. **[NeoMundi Python SDK (`neomundi-io/neomundi-python-sdk`)](https://github.com/neomundi-io/neomundi-python-sdk)** [![GitHub_Stars](https://img.shields.io/github/stars/neomundi-io/neomundi-python-sdk?style=social&color=white)](https://github.com/neomundi-io/neomundi-python-sdk/stargazers)  
+    Apache-2.0 client for measuring AI application responses and gathering signed evidence through the hosted NeoMundi API. The service requires an API key.
+
 ---
 
 ## 🤝 How to Contribute
